@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Icetist/Icetist/output/profile-light.svg" />
-  <img src="https://raw.githubusercontent.com/Icetist/Icetist/output/profile-dark.svg" width="100%" alt="Saahil Talha. Software developer and designer from Dhaka, Bangladesh. Open to work. Building native Windows apps and developer tools." />
+  <img src="https://raw.githubusercontent.com/Icetist/Icetist/output/profile-dark.svg" width="100%" alt="Saahil Talha. Software developer and designer from Dhaka, Bangladesh. Open to work. Building native Windows apps and developer tools." /> 
 </picture>
 
 I build native Windows software and design the interfaces that sit on top of it. I like apps
